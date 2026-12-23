@@ -18,6 +18,9 @@ def products():
 @app.route("/cart")
 def cart():
     return "Cart coming soon!"
+@app.route("/anna")
+def anna():
+    return "anna yeeiii"
 
 
 if __name__ == "__main__":
